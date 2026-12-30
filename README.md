@@ -76,9 +76,9 @@ flowchart TD
 
 ### Strategic 3-Tier Gemini Model Routing
 Model identifiers are driven centrally by `ModelRouter` (`src/melies/config/models.py`) and environment variables:
-- **Pro Tier (`MELIES_MODEL_PRO`, default `gemini-2.5-pro`):** `melies_coordinator`, `itinerary_synthesizer_agent`
-- **Flash Tier (`MELIES_MODEL_FLASH`, default `gemini-2.5-flash`):** `movie_history_agent`, `paris_scene_agent`, `paris_web_search_agent`, `paris_geography_agent`, and the 3 parallel research branches
-- **Flash-Lite Tier (`MELIES_MODEL_LITE`, default `gemini-2.5-flash-lite`):** `grounding_critic_agent`, ADK `LlmEventSummarizer` (history compaction), `AsyncMemoryConsolidator`, and guardrail self-evaluation
+- **Pro Tier (`MELIES_MODEL_PRO`, default `gemini-pro-latest`):** `melies_coordinator`, `itinerary_synthesizer_agent`
+- **Flash Tier (`MELIES_MODEL_FLASH`, default `gemini-flash-latest`):** `movie_history_agent`, `paris_scene_agent`, `paris_web_search_agent`, `paris_geography_agent`, and the 3 parallel research branches
+- **Flash-Lite Tier (`MELIES_MODEL_LITE`, default `gemini-flash-lite-latest`):** `grounding_critic_agent`, ADK `LlmEventSummarizer` (history compaction), `AsyncMemoryConsolidator`, and guardrail self-evaluation
 
 ### Human-in-the-Loop (`ToolConfirmation`) Flow
 

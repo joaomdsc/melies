@@ -170,3 +170,22 @@ def create_secret_provider(settings: MeliesSettings) -> SecretProvider:
             fallback_env=env_provider,
         )
     return env_provider
+
+
+def export_gemini_api_key(provider: SecretProvider) -> bool:
+    """Export resolved `GEMINI_API_KEY` into `os.environ` for ADK / `google-genai`.
+
+    `pydantic-settings` reads `.env` into `MeliesSettings` without mutating
+    `os.environ`, whereas ADK's `Gemini` model wrapper constructs `genai.Client()`
+    from process environment variables. Calling this at startup bridges both
+    `.env` local dev and GCP Secret Manager runtime injection cleanly.
+    """
+    if _normalize_secret(os.environ.get("GEMINI_API_KEY")) or _normalize_secret(
+        os.environ.get("GOOGLE_API_KEY")
+    ):
+        return True
+    api_key = provider.get_secret(SecretKey.GEMINI_API_KEY)
+    if api_key is None:
+        return False
+    os.environ["GEMINI_API_KEY"] = api_key
+    return True

@@ -14,7 +14,7 @@ from google.adk.tools.tool_confirmation import ToolConfirmation
 from google.genai import types
 
 from melies.agents import build_melies_runner
-from melies.config.secrets import SecretKey
+from melies.config.secrets import SecretKey, export_gemini_api_key
 from melies.config.settings import DataMode, MeliesSettings
 from melies.data.catalog import normalize_text
 from melies.memory import (
@@ -116,6 +116,8 @@ class MeliesChatRuntime:
             return
         await self.tool_runtime.ensure_storage()
         set_tool_runtime(self.tool_runtime)
+        if self.settings.data_mode != DataMode.FIXTURE:
+            export_gemini_api_key(self.tool_runtime.secret_provider)
         self.consolidator.start()
         self._started = True
 
@@ -248,8 +250,6 @@ class MeliesChatRuntime:
     ) -> AsyncIterator[SSEEventEnvelope]:
         tracer = get_tracer("melies.api")
         collected_reply: list[str] = []
-        emitted_map = False
-        emitted_outing = False
 
         with tracer.start_as_current_span("melies.api.adk_turn"):
             try:
@@ -289,20 +289,41 @@ class MeliesChatRuntime:
                                 },
                             )
 
-                    # 2. Inspect session state delta for GeoJSON map & finalized outing payloads
+                    # 2. Extract GeoJSON map & finalized outing payloads from tool responses.
+                    # (BaseSessionService.append_event strips `temp:*` keys from state_delta
+                    # before Runner.run_async yields events, so function responses are the
+                    # authoritative transport during live ADK runs.)
+                    emitted_map_in_event = False
+                    emitted_outing_in_event = False
+                    for fn_resp in event.get_function_responses():
+                        resp_data = (
+                            dict(fn_resp.response) if isinstance(fn_resp.response, dict) else {}
+                        )
+                        if (
+                            fn_resp.name == "generate_cinema_map_payload"
+                            and resp_data.get("status") == "ok"
+                        ):
+                            emitted_map_in_event = True
+                            yield SSEEventEnvelope(event="map_update", data=resp_data)
+                        elif (
+                            fn_resp.name == "propose_and_finalize_cinema_outing"
+                            and resp_data.get("status") == "confirmed"
+                        ):
+                            emitted_outing_in_event = True
+                            yield SSEEventEnvelope(event="outing_created", data=resp_data)
+
+                    # Fallback for state_delta when temp keys are preserved
                     state_delta = (
                         event.actions.state_delta
                         if event.actions and event.actions.state_delta
                         else {}
                     )
-                    if "temp:latest_map_payload" in state_delta and not emitted_map:
-                        emitted_map = True
+                    if "temp:latest_map_payload" in state_delta and not emitted_map_in_event:
                         yield SSEEventEnvelope(
                             event="map_update",
                             data=dict(state_delta["temp:latest_map_payload"]),
                         )
-                    if "temp:latest_outing" in state_delta and not emitted_outing:
-                        emitted_outing = True
+                    if "temp:latest_outing" in state_delta and not emitted_outing_in_event:
                         yield SSEEventEnvelope(
                             event="outing_created",
                             data=dict(state_delta["temp:latest_outing"]),

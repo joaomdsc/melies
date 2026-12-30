@@ -13,6 +13,7 @@ from melies.config.secrets import (
     SecretKey,
     SecretResolutionError,
     create_secret_provider,
+    export_gemini_api_key,
 )
 from melies.config.settings import MeliesSettings, SecretBackendType
 
@@ -117,3 +118,30 @@ def test_create_secret_provider_selects_configured_backend() -> None:
         MELIES_GCP_PROJECT_ID="melies-demo-proj",
     )
     assert isinstance(create_secret_provider(gcp_settings), GCPSecretManagerProvider)
+
+
+def test_export_gemini_api_key_populates_env_from_settings(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import os
+
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("GOOGLE_API_KEY", raising=False)
+
+    settings = MeliesSettings(
+        _env_file=None,  # type: ignore[call-arg]
+        GEMINI_API_KEY=SecretStr("from-dotenv-gemini-key"),
+    )
+    provider = EnvSecretProvider(settings=settings)
+    assert export_gemini_api_key(provider) is True
+    assert os.environ["GEMINI_API_KEY"] == "from-dotenv-gemini-key"
+
+    # Existing env var is preserved rather than overwritten
+    monkeypatch.setenv("GEMINI_API_KEY", "existing-env-key")
+    assert export_gemini_api_key(provider) is True
+    assert os.environ["GEMINI_API_KEY"] == "existing-env-key"
+
+    # Returns False when no key is available anywhere
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    empty_provider = EnvSecretProvider(settings=None)
+    assert export_gemini_api_key(empty_provider) is False

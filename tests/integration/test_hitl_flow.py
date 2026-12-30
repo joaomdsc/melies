@@ -162,6 +162,83 @@ async def test_fastapi_web_ui_sse_map_and_full_hitl_lifecycle(
     await app.state.melies_runtime.shutdown()
 
 
+async def test_adk_stream_emits_map_update_and_outing_from_function_responses(
+    fixture_settings: MeliesSettings,
+) -> None:
+    """Verify live ADK stream reads map/outing payloads even when temp:* state is trimmed."""
+    from google.adk.events import Event
+    from google.genai import types
+
+    from melies.api.runtime import MeliesChatRuntime
+
+    runtime = MeliesChatRuntime(fixture_settings)
+    await runtime.start()
+
+    map_payload = {
+        "status": "ok",
+        "type": "FeatureCollection",
+        "center": {"latitude": 48.8543, "longitude": 2.3401},
+        "zoom": 15,
+        "features": [
+            {
+                "type": "Feature",
+                "geometry": {"type": "Point", "coordinates": [2.3401, 48.8543]},
+                "properties": {"kind": "cinema", "name": "Christine Cinéma Club"},
+            }
+        ],
+    }
+
+    async def _fake_run_async(**_kwargs: Any) -> Any:
+        # Simulate ADK BaseSessionService having already stripped temp:* from state_delta
+        yield Event(
+            author="paris_geography_agent",
+            content=types.Content(
+                role="user",
+                parts=[
+                    types.Part(
+                        function_response=types.FunctionResponse(
+                            id="fn-1",
+                            name="generate_cinema_map_payload",
+                            response=map_payload,
+                        )
+                    )
+                ],
+            ),
+        )
+        yield Event(
+            author="paris_geography_agent",
+            content=types.Content(
+                role="model",
+                parts=[types.Part(text="Voici Christine Cinéma Club sur le plan.")],
+            ),
+        )
+
+    runtime.runner.run_async = _fake_run_async  # type: ignore[method-assign]
+    try:
+        events = [
+            env
+            async for env in runtime._run_adk_stream(
+                user_id="camille",
+                session_id="sess-live-map",
+                new_message=types.Content(
+                    role="user",
+                    parts=[types.Part(text="Montre-moi Le Christine")],
+                ),
+                raw_user_text=None,
+            )
+        ]
+        names = [e.event for e in events]
+        assert "map_update" in names
+        assert "token" in names
+        assert names[-1] == "done"
+
+        emitted = next(e.data for e in events if e.event == "map_update")
+        assert emitted["center"] == {"latitude": 48.8543, "longitude": 2.3401}
+        assert emitted["features"][0]["properties"]["name"] == "Christine Cinéma Club"
+    finally:
+        await runtime.shutdown()
+
+
 async def test_fastapi_per_ip_rate_limiter_returns_429(
     fixture_settings: MeliesSettings,
 ) -> None:

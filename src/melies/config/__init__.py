@@ -8,6 +8,7 @@ from melies.config.secrets import (
     SecretProvider,
     SecretResolutionError,
     create_secret_provider,
+    export_gemini_api_key,
 )
 from melies.config.settings import (
     DataMode,
@@ -33,5 +34,6 @@ __all__ = [
     "SecretResolutionError",
     "StorageBackendType",
     "create_secret_provider",
+    "export_gemini_api_key",
     "get_settings",
 ]

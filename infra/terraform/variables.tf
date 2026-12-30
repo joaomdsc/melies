@@ -59,19 +59,19 @@ variable "data_mode" {
 variable "model_pro" {
   description = "Gemini Pro tier model ID for root coordinator and itinerary synthesizer."
   type        = string
-  default     = "gemini-2.5-pro"
+  default     = "gemini-pro-latest"
 }
 
 variable "model_flash" {
   description = "Gemini Flash tier model ID for specialist agents."
   type        = string
-  default     = "gemini-2.5-flash"
+  default     = "gemini-flash-latest"
 }
 
 variable "model_lite" {
   description = "Gemini Flash-Lite tier model ID for compaction, memory consolidation, and grounding critic."
   type        = string
-  default     = "gemini-2.5-flash-lite"
+  default     = "gemini-flash-lite-latest"
 }
 
 variable "enable_maps_js_key" {

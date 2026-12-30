@@ -78,9 +78,9 @@ class MeliesSettings(BaseSettings):
     )
 
     # 3-tier strategic Gemini model routing
-    model_pro: str = Field(default="gemini-2.5-pro", alias="MELIES_MODEL_PRO")
-    model_flash: str = Field(default="gemini-2.5-flash", alias="MELIES_MODEL_FLASH")
-    model_lite: str = Field(default="gemini-2.5-flash-lite", alias="MELIES_MODEL_LITE")
+    model_pro: str = Field(default="gemini-pro-latest", alias="MELIES_MODEL_PRO")
+    model_flash: str = Field(default="gemini-flash-latest", alias="MELIES_MODEL_FLASH")
+    model_lite: str = Field(default="gemini-flash-lite-latest", alias="MELIES_MODEL_LITE")
 
     # API keys (mounted from Secret Manager on Cloud Run or local .env)
     gemini_api_key: SecretStr | None = Field(default=None, alias="GEMINI_API_KEY")
