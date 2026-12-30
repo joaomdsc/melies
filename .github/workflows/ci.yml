@@ -1,0 +1,79 @@
+name: Melies CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  quality-and-tests:
+    name: Lint, Typecheck & Deterministic Evals
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Set up Python 3.12
+        run: uv python install 3.12
+
+      - name: Sync frozen dependencies
+        run: uv sync --frozen --dev
+
+      - name: Lint with ruff
+        run: uv run ruff check .
+
+      - name: Check formatting with ruff
+        run: uv run ruff format --check .
+
+      - name: Static type check with ty
+        run: uv run ty check
+
+      - name: Run deterministic unit, integration & golden eval suite
+        env:
+          MELIES_DATA_MODE: fixture
+          MELIES_OTEL_EXPORTER: memory
+        run: uv run pytest -v --cov=melies --cov-report=term-missing
+
+      - name: Verify ADK CLI agent discovery
+        run: |
+          uv run python -c "from google.adk.cli.utils.agent_loader import AgentLoader; a = AgentLoader('src').load_agent('melies'); assert a.name == 'melies'"
+
+  terraform-validate:
+    name: Terraform Format & Validate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
+
+      - name: Terraform fmt check
+        run: terraform -chdir=infra/terraform fmt -check -recursive
+
+      - name: Terraform init (no backend)
+        run: terraform -chdir=infra/terraform init -backend=false
+
+      - name: Terraform validate
+        run: terraform -chdir=infra/terraform validate
+
+  docker-build:
+    name: Container Build Smoke Test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build production Cloud Run image
+        run: docker build -t melies:ci .

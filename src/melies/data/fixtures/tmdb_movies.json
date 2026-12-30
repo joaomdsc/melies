@@ -1,0 +1,227 @@
+{
+  "directors": {
+    "agnès varda": {
+      "director": "Agnès Varda",
+      "biography_snippet": "Pioneering French filmmaker and photographer (1928–2019), central figure of the Left Bank group associated with la Nouvelle Vague, celebrated for blending fiction, documentary, and feminist visual essays.",
+      "films": [
+        {"tmdb_id": 49018, "title": "La Pointe Courte", "original_title": "La Pointe Courte", "release_year": 1955, "genres": ["Drama", "Nouvelle Vague"], "director": "Agnès Varda", "overview_snippet": "Proto-New Wave portrait interweaving a couple's crisis with fishing-village realism in Sète."},
+        {"tmdb_id": 2368, "title": "Cléo de 5 à 7", "original_title": "Cléo de 5 à 7", "release_year": 1962, "genres": ["Drama", "Nouvelle Vague"], "director": "Agnès Varda", "overview_snippet": "Real-time Parisian odyssey following a young singer awaiting medical test results across the Left Bank."},
+        {"tmdb_id": 2369, "title": "Le Bonheur", "original_title": "Le Bonheur", "release_year": 1965, "genres": ["Drama", "Nouvelle Vague"], "director": "Agnès Varda", "overview_snippet": "Sunlit, unsettling meditation on domestic bliss and infidelity in Impressionist color."},
+        {"tmdb_id": 42159, "title": "Sans toit ni loi", "original_title": "Sans toit ni loi", "release_year": 1985, "genres": ["Drama"], "director": "Agnès Varda", "overview_snippet": "Golden Lion winner tracing the fiercely independent final winter of drifter Mona."},
+        {"tmdb_id": 27420, "title": "Les Glaneurs et la Glaneuse", "original_title": "Les Glaneurs et la Glaneuse", "release_year": 2000, "genres": ["Documentary", "Essay"], "director": "Agnès Varda", "overview_snippet": "Playful, deeply humane handheld documentary about gleaners across France."},
+        {"tmdb_id": 445571, "title": "Visages Villages", "original_title": "Visages Villages", "release_year": 2017, "genres": ["Documentary"], "director": "Agnès Varda", "overview_snippet": "Road-trip collaboration with photographer JR pasting monumental portraits of rural locals."}
+      ]
+    },
+    "jean-luc godard": {
+      "director": "Jean-Luc Godard",
+      "biography_snippet": "Iconoclastic Franco-Swiss director and critic (1930–2022) who revolutionized film editing, jump cuts, and modernist cinema during la Nouvelle Vague.",
+      "films": [
+        {"tmdb_id": 269, "title": "À bout de souffle", "original_title": "À bout de souffle", "release_year": 1960, "genres": ["Crime", "Drama", "Nouvelle Vague"], "director": "Jean-Luc Godard", "overview_snippet": "A charismatic car thief hides in Paris with an American journalism student on the Champs-Élysées."},
+        {"tmdb_id": 274, "title": "Le Mépris", "original_title": "Le Mépris", "release_year": 1963, "genres": ["Drama", "Nouvelle Vague"], "director": "Jean-Luc Godard", "overview_snippet": "A screenwriter's marriage unravels on Capri during Fritz Lang's adaptation of The Odyssey."},
+        {"tmdb_id": 2788, "title": "Pierrot le Fou", "original_title": "Pierrot le Fou", "release_year": 1965, "genres": ["Crime", "Drama", "Romance"], "director": "Jean-Luc Godard", "overview_snippet": "Ferdinand flees bourgeois Paris with Marianne on an anarchic Technicolor escape to the Riviera."}
+      ]
+    },
+    "françois truffaut": {
+      "director": "François Truffaut",
+      "biography_snippet": "Beloved Cahiers du Cinéma critic turned filmmaker (1932–1984), co-founder of la Nouvelle Vague known for autobiographical warmth and cinephile devotion.",
+      "films": [
+        {"tmdb_id": 147, "title": "Les 400 Coups", "original_title": "Les Quatre Cents Coups", "release_year": 1959, "genres": ["Drama", "Nouvelle Vague"], "director": "François Truffaut", "overview_snippet": "Rebellious Parisian boy Antoine Doinel skips school and discovers cinema before fleeing to the sea."},
+        {"tmdb_id": 1628, "title": "Jules et Jim", "original_title": "Jules et Jim", "release_year": 1962, "genres": ["Drama", "Romance", "Nouvelle Vague"], "director": "François Truffaut", "overview_snippet": "Two inseparable friends fall for the free-spirited Catherine across pre- and post-WWI Europe."},
+        {"tmdb_id": 1677, "title": "La Nuit américaine", "original_title": "La Nuit américaine", "release_year": 1973, "genres": ["Comedy", "Drama"], "director": "François Truffaut", "overview_snippet": "Oscar-winning love letter to filmmaking chaos on a Nice studio lot."}
+      ]
+    },
+    "federico fellini": {
+      "director": "Federico Fellini",
+      "biography_snippet": "Visionary Italian auteur (1920–1993) whose baroque, dreamlike spectacles shaped post-war European cinema.",
+      "films": [
+        {"tmdb_id": 439, "title": "La Dolce Vita", "original_title": "La dolce vita", "release_year": 1960, "genres": ["Drama", "Comedy", "Italian Cinema"], "director": "Federico Fellini", "overview_snippet": "Seven decadent nights following gossip journalist Marcello Rubini through Rome's Via Veneto."},
+        {"tmdb_id": 422, "title": "8½", "original_title": "Otto e mezzo", "release_year": 1963, "genres": ["Drama", "Fantasy", "Italian Cinema"], "director": "Federico Fellini", "overview_snippet": "A blocked Italian film director retreats into memories and surreal fantasies during pre-production."}
+      ]
+    },
+    "sergio leone": {
+      "director": "Sergio Leone",
+      "biography_snippet": "Italian master (1929–1989) who invented the operatic Spaghetti Western alongside composer Ennio Morricone.",
+      "films": [
+        {"tmdb_id": 391, "title": "A Fistful of Dollars", "original_title": "Per un pugno di dollari", "release_year": 1964, "genres": ["Western", "Spaghetti Western"], "director": "Sergio Leone", "overview_snippet": "A nameless drifter plays two rival border-town families against one another."},
+        {"tmdb_id": 429, "title": "The Good, the Bad and the Ugly", "original_title": "Il buono, il brutto, il cattivo", "release_year": 1966, "genres": ["Western", "Spaghetti Western"], "director": "Sergio Leone", "overview_snippet": "Three gunslingers race across Civil War territory for buried Confederate gold."},
+        {"tmdb_id": 335, "title": "Once Upon a Time in the West", "original_title": "C'era una volta il West", "release_year": 1968, "genres": ["Western", "Spaghetti Western"], "director": "Sergio Leone", "overview_snippet": "Monumental widescreen elegy of revenge and the coming of the railroad."}
+      ]
+    },
+    "jean-pierre melville": {
+      "director": "Jean-Pierre Melville",
+      "biography_snippet": "Stylistic pioneer of the minimalist French polar and spiritual godfather of la Nouvelle Vague (1917–1973).",
+      "films": [
+        {"tmdb_id": 5511, "title": "Le Samouraï", "original_title": "Le Samouraï", "release_year": 1967, "genres": ["Crime", "Thriller", "Film Noir"], "director": "Jean-Pierre Melville", "overview_snippet": "Methodical Parisian hitman Jef Costello navigates police traps and underworld betrayal in trench coat and fedora."},
+        {"tmdb_id": 15919, "title": "L'Armée des ombres", "original_title": "L'Armée des ombres", "release_year": 1969, "genres": ["War", "Drama", "Thriller"], "director": "Jean-Pierre Melville", "overview_snippet": "Harrowing portrait of French Resistance fighters during the Occupation."}
+      ]
+    },
+    "justine triet": {
+      "director": "Justine Triet",
+      "biography_snippet": "Acclaimed contemporary French filmmaker and Palme d'Or winner for Anatomie d'une chute.",
+      "films": [
+        {"tmdb_id": 915935, "title": "Anatomie d'une chute", "original_title": "Anatomie d'une chute", "release_year": 2023, "genres": ["Thriller", "Drama"], "director": "Justine Triet", "overview_snippet": "A novelist stands trial in the French Alps after her husband's fatal fall."}
+      ]
+    }
+  },
+  "actors": {
+    "alain delon": {
+      "actor": "Alain Delon",
+      "biography_snippet": "Legendary French screen icon (1935–2024), unforgettable star of European art cinema and French polar classics.",
+      "films": [
+        {"tmdb_id": 10397, "title": "Plein Soleil", "original_title": "Plein Soleil", "release_year": 1960, "genres": ["Thriller", "Crime"], "director": "René Clément", "character": "Tom Ripley"},
+        {"tmdb_id": 11576, "title": "Il Gattopardo (Le Guépard)", "original_title": "Il gattopardo", "release_year": 1963, "genres": ["Drama", "Historical"], "director": "Luchino Visconti", "character": "Tancredi Falconeri"},
+        {"tmdb_id": 5511, "title": "Le Samouraï", "original_title": "Le Samouraï", "release_year": 1967, "genres": ["Crime", "Thriller"], "director": "Jean-Pierre Melville", "character": "Jef Costello"}
+      ]
+    },
+    "jean-paul belmondo": {
+      "actor": "Jean-Paul Belmondo",
+      "biography_snippet": "Charismatic French star (1933–2021) who became the face of la Nouvelle Vague before dominating French action cinema.",
+      "films": [
+        {"tmdb_id": 269, "title": "À bout de souffle", "original_title": "À bout de souffle", "release_year": 1960, "genres": ["Crime", "Drama"], "director": "Jean-Luc Godard", "character": "Michel Poiccard"},
+        {"tmdb_id": 2788, "title": "Pierrot le Fou", "original_title": "Pierrot le Fou", "release_year": 1965, "genres": ["Crime", "Romance"], "director": "Jean-Luc Godard", "character": "Ferdinand Griffon"}
+      ]
+    },
+    "marcello mastroianni": {
+      "actor": "Marcello Mastroianni",
+      "biography_snippet": "Quintessential Italian leading man (1924–1996) famed for his ironic charm with Fellini, Antonioni, and De Sica.",
+      "films": [
+        {"tmdb_id": 439, "title": "La Dolce Vita", "original_title": "La dolce vita", "release_year": 1960, "genres": ["Drama", "Comedy"], "director": "Federico Fellini", "character": "Marcello Rubini"},
+        {"tmdb_id": 422, "title": "8½", "original_title": "Otto e mezzo", "release_year": 1963, "genres": ["Drama", "Fantasy"], "director": "Federico Fellini", "character": "Guido Anselmi"}
+      ]
+    },
+    "sandra hüller": {
+      "actor": "Sandra Hüller",
+      "biography_snippet": "Award-winning German actress renowned across European auteur cinema (Toni Erdmann, Anatomie d'une chute, The Zone of Interest).",
+      "films": [
+        {"tmdb_id": 915935, "title": "Anatomie d'une chute", "original_title": "Anatomie d'une chute", "release_year": 2023, "genres": ["Thriller", "Drama"], "director": "Justine Triet", "character": "Sandra Voyter"}
+      ]
+    }
+  },
+  "movies": {
+    "cléo de 5 à 7": {
+      "tmdb_id": 2368,
+      "title": "Cléo de 5 à 7",
+      "original_title": "Cléo de 5 à 7",
+      "release_year": 1962,
+      "runtime_minutes": 90,
+      "directors": ["Agnès Varda"],
+      "top_cast": ["Corinne Marchand", "Antoine Bourseiller", "Dominique Davray", "Michel Legrand"],
+      "genres": ["Drama", "Nouvelle Vague"],
+      "origin_countries": ["FR", "IT"],
+      "original_language": "fr",
+      "overview": "Unfolding nearly in real time across Paris's Left Bank and Parc Montsouris, pop singer Cléo awaits the result of a medical biopsy."
+    },
+    "à bout de souffle": {
+      "tmdb_id": 269,
+      "title": "À bout de souffle",
+      "original_title": "À bout de souffle",
+      "release_year": 1960,
+      "runtime_minutes": 90,
+      "directors": ["Jean-Luc Godard"],
+      "top_cast": ["Jean-Paul Belmondo", "Jean Seberg", "Daniel Boulanger"],
+      "genres": ["Crime", "Drama", "Nouvelle Vague"],
+      "origin_countries": ["FR"],
+      "original_language": "fr",
+      "overview": "Small-time crook Michel Poiccard flees to Paris after shooting a policeman and tries to persuade American student Patricia to escape with him to Italy."
+    },
+    "le samouraï": {
+      "tmdb_id": 5511,
+      "title": "Le Samouraï",
+      "original_title": "Le Samouraï",
+      "release_year": 1967,
+      "runtime_minutes": 105,
+      "directors": ["Jean-Pierre Melville"],
+      "top_cast": ["Alain Delon", "François Périer", "Nathalie Delon", "Cathy Rosier"],
+      "genres": ["Crime", "Thriller", "Film Noir"],
+      "origin_countries": ["FR", "IT"],
+      "original_language": "fr",
+      "overview": "In a cool, rain-washed Paris, solitary hitman Jef Costello executes a nightclub job witnessed by a pianist, triggering a relentless police hunt."
+    },
+    "la dolce vita": {
+      "tmdb_id": 439,
+      "title": "La Dolce Vita",
+      "original_title": "La dolce vita",
+      "release_year": 1960,
+      "runtime_minutes": 174,
+      "directors": ["Federico Fellini"],
+      "top_cast": ["Marcello Mastroianni", "Anita Ekberg", "Anouk Aimée", "Yvonne Furneaux"],
+      "genres": ["Drama", "Comedy", "Italian Cinema"],
+      "origin_countries": ["IT", "FR"],
+      "original_language": "it",
+      "overview": "Tabloid writer Marcello Rubini drifts through Rome's high society, intellectuals, and paparazzi in search of meaning."
+    },
+    "the good, the bad and the ugly": {
+      "tmdb_id": 429,
+      "title": "The Good, the Bad and the Ugly",
+      "original_title": "Il buono, il brutto, il cattivo",
+      "release_year": 1966,
+      "runtime_minutes": 177,
+      "directors": ["Sergio Leone"],
+      "top_cast": ["Clint Eastwood", "Eli Wallach", "Lee Van Cleef"],
+      "genres": ["Western", "Spaghetti Western"],
+      "origin_countries": ["IT", "ES", "DE"],
+      "original_language": "it",
+      "overview": "An uneasy alliance between Blondie and Tuco collides with ruthless Angel Eyes in a Civil War treasure hunt scored by Ennio Morricone."
+    },
+    "anatomie d'une chute": {
+      "tmdb_id": 915935,
+      "title": "Anatomie d'une chute",
+      "original_title": "Anatomie d'une chute",
+      "release_year": 2023,
+      "runtime_minutes": 152,
+      "directors": ["Justine Triet"],
+      "top_cast": ["Sandra Hüller", "Swann Arlaud", "Milo Machado-Graner", "Antoine Reinartz"],
+      "genres": ["Thriller", "Drama"],
+      "origin_countries": ["FR"],
+      "original_language": "fr",
+      "overview": "When Samuel falls from his Alpine chalet, his wife Sandra faces a forensic courtroom dissection of their marriage."
+    }
+  },
+  "movements": {
+    "nouvelle vague": {
+      "movement_name": "La Nouvelle Vague (French New Wave)",
+      "era": "Late 1950s – 1960s",
+      "countries": ["France"],
+      "summary": "Born among Cahiers du Cinéma critics and Left Bank filmmakers in Paris, la Nouvelle Vague rejected studio artifice for handheld location shooting, jump cuts, natural light, and auteur expression.",
+      "key_directors": ["Jean-Luc Godard", "François Truffaut", "Agnès Varda", "Éric Rohmer", "Claude Chabrol", "Jacques Rivette", "Alain Resnais"],
+      "essential_films": ["Les 400 Coups (1959)", "À bout de souffle (1960)", "Cléo de 5 à 7 (1962)", "Jules et Jim (1962)", "Le Mépris (1963)"],
+      "source_attribution": "Curated Melies Cinema History Index"
+    },
+    "italian neorealism": {
+      "movement_name": "Italian Neorealism (Neorealismo)",
+      "era": "1943 – 1952",
+      "countries": ["Italy"],
+      "summary": "Post-WWII Italian movement shot on real streets with non-professional actors, focusing on working-class dignity, moral urgency, and everyday life.",
+      "key_directors": ["Roberto Rossellini", "Vittorio De Sica", "Luchino Visconti", "Giuseppe De Santis"],
+      "essential_films": ["Roma città aperta (1945)", "Ladri di biciclette (1948)", "La Terra Trema (1948)", "Umberto D. (1952)"],
+      "source_attribution": "Curated Melies Cinema History Index"
+    },
+    "spaghetti western": {
+      "movement_name": "Spaghetti Western (Western all'italiana)",
+      "era": "Mid-1960s – Mid-1970s",
+      "countries": ["Italy", "Spain"],
+      "summary": "Stylized Italian-produced Westerns filmed largely in Almería and Cinecittà, subverting Hollywood myth with morally ambiguous antiheroes, extreme close-ups, and operatic scores.",
+      "key_directors": ["Sergio Leone", "Sergio Corbucci", "Sergio Sollima", "Duccio Tessari"],
+      "essential_films": ["A Fistful of Dollars (1964)", "The Good, the Bad and the Ugly (1966)", "Django (1966)", "Once Upon a Time in the West (1968)"],
+      "source_attribution": "Curated Melies Cinema History Index"
+    },
+    "italian cinema": {
+      "movement_name": "Italian Cinema (Neorealism to Modern Auteurs)",
+      "era": "1945 – Present",
+      "countries": ["Italy"],
+      "summary": "From post-war Neorealism and commedia all'italiana to Fellini's baroque modernism, Antonioni's alienation, Leone's Spaghetti Westerns, and contemporary masters like Sorrentino and Rohrwacher.",
+      "key_directors": ["Federico Fellini", "Michelangelo Antonioni", "Vittorio De Sica", "Luchino Visconti", "Sergio Leone", "Giuseppe Tornatore", "Alice Rohrwacher"],
+      "essential_films": ["Ladri di biciclette (1948)", "La Dolce Vita (1960)", "8½ (1963)", "The Good, the Bad and the Ugly (1966)", "Cinema Paradiso (1988)"],
+      "source_attribution": "Curated Melies Cinema History Index"
+    },
+    "french poetic realism": {
+      "movement_name": "French Poetic Realism (Réalisme Poétique)",
+      "era": "1930s – Early 1940s",
+      "countries": ["France"],
+      "summary": "Lyrical, fatalistic pre-war French cinema blending atmospheric studio streets, working-class romance, and shadow-drenched noir sensibilities.",
+      "key_directors": ["Jean Renoir", "Marcel Carné", "Julien Duvivier", "Jean Vigo"],
+      "essential_films": ["L'Atalante (1934)", "Pépé le Moko (1937)", "Le Quai des brumes (1938)", "Les Enfants du paradis (1945)"],
+      "source_attribution": "Curated Melies Cinema History Index"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+project_id            = "your-gcp-project-id"
+region                = "europe-west9"
+firestore_location    = "eur3"
+service_name          = "melies"
+image_tag             = "latest"
+allow_unauthenticated = false
+max_instance_count    = 3
+rate_limit_rpm        = 20
+data_mode             = "hybrid"
+enable_maps_js_key    = false

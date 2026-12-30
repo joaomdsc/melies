@@ -1,0 +1,31 @@
+## Functional requirements
+
+I want an agent to help a user in Paris plan a session at the movies. We need to look for movies currently screening in Paris, with the possibility to search by director, by actors, by location (geographical areas, or even specific cinemas), or search for a specific movie.
+
+I’m thinking of at least the following subagents:
+
+* One agent is specialized in movie history, it knows how to search for the filmography of any given director or actor, it know about movie genres (comedy, thriller, action) as well as specific periods or countries (italian cinema, la nouvelle vague, spaghetti westerns, …).
+ 
+ * One agent specializes in the Paris scene, currently shown movies, ongoing festivals, the programming of the Cinemathèque or the small “Art et Essai” theatres. It should also be able to inform on upcoming premieres. It should also be aware of pricing considerations, the existence of “fidelity cards” and other forms of subscription.
+
+* One agent deals with geography, it knows about the Paris “arrondissements”, it can locate theatres precisely, it can interact with Google maps to get maps, calculate distances, and offer directions to any given theatre. 
+
+The system should keep track of user preferences in terms of movies, directors, actors, as well as locations, areas, and specific theatres.
+
+It will be called "melies", to honor the memory of Georges Méliès, a french cinema pioneer.
+
+## Technical requirements
+
+There should be a graphical web UI, capable in particular of display maps, and the possibility for the user to interact with the system.
+
+We also want a simpler TUI based on Textual and Rich, allowing a chatbot-like interaction.
+
+The entire system needs to run locally, but also be deployable to a Cloud Run.
+
+It should be coded in Python, using ‘uv’ for project management and the usual python tooling (ruff, ty, …)
+
+## Assignment conformity
+
+This project is part of an assignment related to the Kaggle 5-day course. Here’s a document titled "Ai in 5 Days Assessment Agent” that describes the assignment: https://docs.google.com/document/d/1j2lS_OQ3PF1Uak6J-OM6ZAO6grDi7pnkJM70XEhJh8c. Pay especial attention to the evaluation criteria and grading rubric.
+
+When designing the system, we should keep in mind the need to satisfy all of the different evaluation criteria, don’t hesitate to suggest functionality if it helps to address any of the criteria.

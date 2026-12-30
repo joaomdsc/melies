@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Méliès — Paris Cinema Concierge</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">🎞</span>
+      <div>
+        <h1>Méliès</h1>
+        <p class="subtitle">Paris Cinema Concierge</p>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <label class="profile-picker" for="user-id-input">
+        <span>Profile</span>
+        <input id="user-id-input" type="text" value="default" maxlength="64" aria-label="User profile ID" />
+      </label>
+      <button id="btn-preferences" class="btn btn-secondary" type="button">Preferences</button>
+      <button id="btn-new-session" class="btn btn-ghost" type="button">New Session</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left Pane: Streamlined Chat Concierge -->
+    <section class="chat-pane" aria-label="Chat with Melies">
+      <div id="messages" class="messages" role="log" aria-live="polite">
+        <article class="msg msg-assistant">
+          <div class="msg-role">Méliès</div>
+          <div class="msg-body">
+            Bonjour ! Tell me what you're in the mood for tonight in Paris — a director, actor,
+            cinema movement (<em>la Nouvelle Vague</em>, Italian cinema, spaghetti westerns), an
+            <em>arrondissement</em>, or your fidelity pass (UGC Illimité, Pathé CinéPass, Carte CIP,
+            Libre Pass).
+          </div>
+        </article>
+      </div>
+
+      <div class="starter-row" aria-label="Starter suggestions">
+        <button class="chip" type="button" data-prompt="Which Agnès Varda films are playing in Paris this week?">
+          Agnès Varda in Paris
+        </button>
+        <button class="chip" type="button" data-prompt="Je cherche une séance VOSTFR au Champo ce soir avec tarif étudiant">
+          VOSTFR au Champo (FR)
+        </button>
+        <button class="chip" type="button" data-prompt="Locate cinemas near Bastille and give me metro directions to Le Louxor">
+          Bastille → Le Louxor
+        </button>
+        <button class="chip" type="button" data-prompt="Lock in tonight's screening at Le Champo and create my calendar invite">
+          Finalize Outing (.ics)
+        </button>
+      </div>
+
+      <form id="chat-form" class="composer">
+        <textarea
+          id="chat-input"
+          rows="2"
+          maxlength="4000"
+          placeholder="Ask in English or French about Paris screenings, directors, passes, or directions..."
+          required
+        ></textarea>
+        <button id="btn-send" class="btn btn-primary" type="submit">Send</button>
+      </form>
+    </section>
+
+    <!-- Right Pane: Interactive Paris Cinema Map -->
+    <section class="map-pane" aria-label="Interactive Paris Cinema Map">
+      <div class="map-header">
+        <h2>Paris Cinema Map</h2>
+        <span id="map-provider-badge" class="badge">Loading map...</span>
+      </div>
+      <div id="paris-map" class="map-canvas"></div>
+      <div id="map-legend" class="map-legend">
+        <span><i class="dot dot-cinematheque"></i>Cinémathèque</span>
+        <span><i class="dot dot-art"></i>Art et Essai</span>
+        <span><i class="dot dot-indep"></i>Independent</span>
+        <span><i class="dot dot-multiplex"></i>Multiplex</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-over Preferences & Saved Outings Drawer -->
+  <aside id="preferences-drawer" class="drawer hidden" aria-label="User cinema preferences">
+    <div class="drawer-header">
+      <h2>Cinema Preferences</h2>
+      <button id="btn-close-drawer" class="btn btn-ghost" type="button" aria-label="Close">✕</button>
+    </div>
+    <div id="preferences-content" class="drawer-body">
+      <p class="muted">Loading profile...</p>
+    </div>
+  </aside>
+
+  <!-- HITL ToolConfirmation Modal -->
+  <div id="hitl-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="hitl-title">
+    <div class="modal-card">
+      <h2 id="hitl-title">Confirmation Required</h2>
+      <p id="hitl-hint" class="hitl-hint"></p>
+      <pre id="hitl-payload" class="hitl-payload"></pre>
+      <div class="modal-actions">
+        <button id="btn-hitl-reject" class="btn btn-ghost" type="button">Reject</button>
+        <button id="btn-hitl-approve" class="btn btn-primary" type="button">Approve</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

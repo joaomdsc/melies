@@ -1,0 +1,64 @@
+{
+  "bastille::le-louxor::transit": {
+    "distance_meters": 4100,
+    "duration_minutes": 17,
+    "transit_summary": "Metro Line 5 (Bastille → Gare du Nord) then Line 4 (1 stop → Barbès - Rochechouart)",
+    "step_directions": [
+      "Board Metro Line 5 northbound at Bastille toward Bobigny - Pablo Picasso (8 stops to Gare du Nord).",
+      "Transfer at Gare du Nord to Metro Line 4 northbound toward Porte de Clignancourt (1 stop to Barbès - Rochechouart).",
+      "Exit at Boulevard de Magenta; Le Louxor is directly across the crossroads (2 min walk)."
+    ],
+    "polyline_coords": [[48.8532, 2.3692], [48.8675, 2.3638], [48.8809, 2.3553], [48.8835, 2.3499]]
+  },
+  "bastille::le-champo::transit": {
+    "distance_meters": 2850,
+    "duration_minutes": 15,
+    "transit_summary": "Metro Line 1 (Bastille → Saint-Paul) + Bus 86 or Metro Line 1 → Châtelet then Line 4 → Odéon",
+    "step_directions": [
+      "Board Metro Line 1 westbound at Bastille toward La Défense (3 stops to Châtelet).",
+      "Transfer at Châtelet to Metro Line 4 southbound toward Bagneux (2 stops to Odéon).",
+      "Walk 4 minutes east along Rue de l'École-de-Médecine and Rue des Écoles to 51 rue des Écoles."
+    ],
+    "polyline_coords": [[48.8532, 2.3692], [48.8584, 2.3470], [48.8522, 2.3388], [48.8501, 2.3432]]
+  },
+  "odeon::le-champo::walking": {
+    "distance_meters": 420,
+    "duration_minutes": 5,
+    "transit_summary": "5 min walk along Boulevard Saint-Germain and Rue des Écoles",
+    "step_directions": [
+      "Head east from Carrefour de l'Odéon on Rue de l'École-de-Médecine.",
+      "Continue onto Rue des Écoles to the corner of Rue Champollion (51 rue des Écoles)."
+    ],
+    "polyline_coords": [[48.8522, 2.3388], [48.8511, 2.3411], [48.8501, 2.3432]]
+  },
+  "odeon::filmotheque-quartier-latin::walking": {
+    "distance_meters": 440,
+    "duration_minutes": 6,
+    "transit_summary": "6 min walk into Rue Champollion (Quartier Latin)",
+    "step_directions": [
+      "Walk east from Odéon toward Boulevard Saint-Michel.",
+      "Turn right onto Rue Champollion; La Filmothèque is at number 9."
+    ],
+    "polyline_coords": [[48.8522, 2.3388], [48.8501, 2.3430], [48.8495, 2.3430]]
+  },
+  "odeon::christine-cinema-club::walking": {
+    "distance_meters": 290,
+    "duration_minutes": 4,
+    "transit_summary": "4 min walk via Rue de l'Ancienne Comédie and Rue Christine",
+    "step_directions": [
+      "Walk north from Odéon via Rue de l'Ancienne Comédie.",
+      "Turn right onto Rue Dauphine, then right onto Rue Christine (number 4)."
+    ],
+    "polyline_coords": [[48.8522, 2.3388], [48.8536, 2.3395], [48.8543, 2.3401]]
+  },
+  "chatelet::cinematheque-francaise::transit": {
+    "distance_meters": 4300,
+    "duration_minutes": 12,
+    "transit_summary": "Metro Line 14 direct (Châtelet → Bercy, 2 stops) + 4 min walk",
+    "step_directions": [
+      "Board Metro Line 14 southbound at Châtelet toward Aéroport d'Orly (2 stops to Bercy).",
+      "Exit toward Parc de Bercy and walk 4 minutes along Rue de Bercy to number 51."
+    ],
+    "polyline_coords": [[48.8584, 2.3470], [48.8448, 2.3735], [48.8401, 2.3794], [48.8373, 2.3826]]
+  }
+}

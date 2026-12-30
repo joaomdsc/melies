@@ -1,0 +1,182 @@
+[
+  {
+    "number": 1,
+    "label": "1er arrondissement (Louvre / Les Halles)",
+    "postal_code": "75001",
+    "center": {"latitude": 48.8626, "longitude": 2.3364},
+    "neighborhoods": ["Louvre", "Les Halles", "Palais-Royal", "Châtelet"],
+    "adjacent_arrondissements": [2, 3, 4, 6, 7, 8],
+    "major_hubs": ["Châtelet - Les Halles", "Palais Royal - Musée du Louvre"]
+  },
+  {
+    "number": 2,
+    "label": "2e arrondissement (Bourse / Grands Boulevards)",
+    "postal_code": "75002",
+    "center": {"latitude": 48.8686, "longitude": 2.3414},
+    "neighborhoods": ["Bourse", "Sentier", "Montorgueil", "Grands Boulevards", "Bonne Nouvelle"],
+    "adjacent_arrondissements": [1, 3, 9, 10],
+    "major_hubs": ["Bonne Nouvelle", "Grands Boulevards", "Opéra"]
+  },
+  {
+    "number": 3,
+    "label": "3e arrondissement (Haut-Marais / Temple)",
+    "postal_code": "75003",
+    "center": {"latitude": 48.8637, "longitude": 2.3615},
+    "neighborhoods": ["Haut-Marais", "Le Marais", "Beaubourg", "Arts-et-Métiers", "République"],
+    "adjacent_arrondissements": [1, 2, 4, 10, 11],
+    "major_hubs": ["République", "Rambuteau", "Arts et Métiers"]
+  },
+  {
+    "number": 4,
+    "label": "4e arrondissement (Hôtel de Ville / Marais)",
+    "postal_code": "75004",
+    "center": {"latitude": 48.8543, "longitude": 2.3574},
+    "neighborhoods": ["Le Marais", "Hôtel de Ville", "Saint-Paul", "Île de la Cité", "Île Saint-Louis", "Bastille"],
+    "adjacent_arrondissements": [1, 3, 5, 11, 12],
+    "major_hubs": ["Hôtel de Ville", "Saint-Paul", "Bastille"]
+  },
+  {
+    "number": 5,
+    "label": "5e arrondissement (Quartier Latin / Panthéon)",
+    "postal_code": "75005",
+    "center": {"latitude": 48.8448, "longitude": 2.3498},
+    "neighborhoods": ["Quartier Latin", "Latin Quarter", "Panthéon", "Sorbonne", "Jussieu", "Mouffetard", "Saint-Michel"],
+    "adjacent_arrondissements": [4, 6, 13, 14],
+    "major_hubs": ["Cluny - La Sorbonne", "Saint-Michel", "Jussieu", "Luxembourg"]
+  },
+  {
+    "number": 6,
+    "label": "6e arrondissement (Saint-Germain-des-Prés / Odéon)",
+    "postal_code": "75006",
+    "center": {"latitude": 48.8491, "longitude": 2.3329},
+    "neighborhoods": ["Saint-Germain-des-Prés", "Odéon", "Luxembourg", "Rennes", "Montparnasse"],
+    "adjacent_arrondissements": [1, 5, 7, 14, 15],
+    "major_hubs": ["Odéon", "Saint-Germain-des-Prés", "Saint-Sulpice", "Montparnasse - Bienvenüe"]
+  },
+  {
+    "number": 7,
+    "label": "7e arrondissement (Palais-Bourbon / Tour Eiffel)",
+    "postal_code": "75007",
+    "center": {"latitude": 48.8565, "longitude": 2.3125},
+    "neighborhoods": ["Invalides", "Tour Eiffel", "Champ-de-Mars", "Saint-Thomas-d'Aquin", "Rue du Bac"],
+    "adjacent_arrondissements": [1, 6, 8, 15, 16],
+    "major_hubs": ["Invalides", "Sèvres - Babylone", "École Militaire"]
+  },
+  {
+    "number": 8,
+    "label": "8e arrondissement (Élysée / Champs-Élysées)",
+    "postal_code": "75008",
+    "center": {"latitude": 48.8744, "longitude": 2.3106},
+    "neighborhoods": ["Champs-Élysées", "Étoile", "Madeleine", "Saint-Lazare", "Monceau"],
+    "adjacent_arrondissements": [1, 7, 9, 16, 17],
+    "major_hubs": ["Charles de Gaulle - Étoile", "Saint-Lazare", "George V", "Concorde"]
+  },
+  {
+    "number": 9,
+    "label": "9e arrondissement (Opéra / Pigalle)",
+    "postal_code": "75009",
+    "center": {"latitude": 48.8768, "longitude": 2.3375},
+    "neighborhoods": ["Opéra", "Grands Boulevards", "Pigalle", "South Pigalle", "SoPi", "Saint-Georges"],
+    "adjacent_arrondissements": [2, 8, 10, 18],
+    "major_hubs": ["Opéra", "Grands Boulevards", "Pigalle", "Saint-Lazare"]
+  },
+  {
+    "number": 10,
+    "label": "10e arrondissement (Canal Saint-Martin / Gare du Nord)",
+    "postal_code": "75010",
+    "center": {"latitude": 48.8761, "longitude": 2.3607},
+    "neighborhoods": ["Canal Saint-Martin", "Strasbourg Saint-Denis", "Gare du Nord", "Gare de l'Est", "Barbès"],
+    "adjacent_arrondissements": [2, 3, 9, 11, 18, 19],
+    "major_hubs": ["Gare du Nord", "Gare de l'Est", "République", "Strasbourg - Saint-Denis"]
+  },
+  {
+    "number": 11,
+    "label": "11e arrondissement (Bastille / Oberkampf)",
+    "postal_code": "75011",
+    "center": {"latitude": 48.8594, "longitude": 2.3788},
+    "neighborhoods": ["Bastille", "Oberkampf", "Voltaire", "Charonne", "République", "Nation", "Roquette"],
+    "adjacent_arrondissements": [3, 4, 10, 12, 19, 20],
+    "major_hubs": ["Bastille", "République", "Nation", "Ledru-Rollin"]
+  },
+  {
+    "number": 12,
+    "label": "12e arrondissement (Bercy / Reuilly)",
+    "postal_code": "75012",
+    "center": {"latitude": 48.8396, "longitude": 2.3954},
+    "neighborhoods": ["Bercy", "Bercy Village", "Gare de Lyon", "Aligre", "Nation", "Daumesnil"],
+    "adjacent_arrondissements": [4, 11, 13, 20],
+    "major_hubs": ["Bercy", "Gare de Lyon", "Cour Saint-Émilion", "Nation"]
+  },
+  {
+    "number": 13,
+    "label": "13e arrondissement (Gobelins / Bibliothèque)",
+    "postal_code": "75013",
+    "center": {"latitude": 48.8299, "longitude": 2.3622},
+    "neighborhoods": ["Gobelins", "Place d'Italie", "Butte-aux-Cailles", "Bibliothèque François-Mitterrand", "Olympiades"],
+    "adjacent_arrondissements": [5, 12, 14],
+    "major_hubs": ["Place d'Italie", "Bibliothèque François-Mitterrand", "Les Gobelins"]
+  },
+  {
+    "number": 14,
+    "label": "14e arrondissement (Montparnasse / Alésia)",
+    "postal_code": "75014",
+    "center": {"latitude": 48.8313, "longitude": 2.3266},
+    "neighborhoods": ["Montparnasse", "Denfert-Rochereau", "Alésia", "Pernety", "Daguerre"],
+    "adjacent_arrondissements": [5, 6, 13, 15],
+    "major_hubs": ["Montparnasse - Bienvenüe", "Denfert-Rochereau", "Alésia", "Pernety"]
+  },
+  {
+    "number": 15,
+    "label": "15e arrondissement (Vaugirard / Beaugrenelle)",
+    "postal_code": "75015",
+    "center": {"latitude": 48.8412, "longitude": 2.2994},
+    "neighborhoods": ["Beaugrenelle", "Vaugirard", "Commerce", "Convention", "Grenelle"],
+    "adjacent_arrondissements": [6, 7, 14, 16],
+    "major_hubs": ["La Motte-Picquet - Grenelle", "Charles Michels", "Montparnasse - Bienvenüe"]
+  },
+  {
+    "number": 16,
+    "label": "16e arrondissement (Passy / Trocadéro)",
+    "postal_code": "75016",
+    "center": {"latitude": 48.8637, "longitude": 2.2769},
+    "neighborhoods": ["Passy", "Trocadéro", "Auteuil", "La Muette", "Porte Maillot"],
+    "adjacent_arrondissements": [7, 8, 15, 17],
+    "major_hubs": ["Trocadéro", "Passy", "La Muette", "Charles de Gaulle - Étoile"]
+  },
+  {
+    "number": 17,
+    "label": "17e arrondissement (Batignolles / Ternes)",
+    "postal_code": "75017",
+    "center": {"latitude": 48.8874, "longitude": 2.3075},
+    "neighborhoods": ["Batignolles", "Ternes", "Monceau", "Place de Clichy", "Épinettes"],
+    "adjacent_arrondissements": [8, 16, 18],
+    "major_hubs": ["Place de Clichy", "Villiers", "Ternes", "Porte Maillot"]
+  },
+  {
+    "number": 18,
+    "label": "18e arrondissement (Montmartre / Clignancourt)",
+    "postal_code": "75018",
+    "center": {"latitude": 48.8919, "longitude": 2.3446},
+    "neighborhoods": ["Montmartre", "Abbesses", "Pigalle", "Jules Joffrin", "Barbès", "Place de Clichy"],
+    "adjacent_arrondissements": [9, 10, 17, 19],
+    "major_hubs": ["Abbesses", "Place de Clichy", "Barbès - Rochechouart", "Pigalle"]
+  },
+  {
+    "number": 19,
+    "label": "19e arrondissement (La Villette / Buttes-Chaumont)",
+    "postal_code": "75019",
+    "center": {"latitude": 48.8827, "longitude": 2.3827},
+    "neighborhoods": ["Bassin de la Villette", "Buttes-Chaumont", "Stalingrad", "Jaurès", "Belleville"],
+    "adjacent_arrondissements": [10, 11, 18, 20],
+    "major_hubs": ["Stalingrad", "Jaurès", "Porte de la Villette"]
+  },
+  {
+    "number": 20,
+    "label": "20e arrondissement (Belleville / Gambetta)",
+    "postal_code": "75020",
+    "center": {"latitude": 48.8638, "longitude": 2.3985},
+    "neighborhoods": ["Belleville", "Ménilmontant", "Gambetta", "Père-Lachaise", "Charonne"],
+    "adjacent_arrondissements": [11, 12, 19],
+    "major_hubs": ["Gambetta", "Belleville", "Nation", "Père-Lachaise"]
+  }
+]

@@ -1,0 +1,38 @@
+name: Melies Live ADK Eval
+
+on:
+  workflow_dispatch:
+    inputs:
+      data_mode:
+        description: "Data mode for live ADK eval (fixture tools with live Gemini, or hybrid)"
+        required: false
+        default: "fixture"
+
+permissions:
+  contents: read
+
+jobs:
+  live-adk-eval:
+    name: Live Gemini ADK Golden Evaluation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Set up Python 3.12
+        run: uv python install 3.12
+
+      - name: Sync dependencies with eval extras
+        run: uv sync --frozen --dev --extra eval
+
+      - name: Run ADK AgentEvaluator against golden dataset
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MELIES_DATA_MODE: ${{ inputs.data_mode || 'fixture' }}
+          MELIES_RUN_LIVE_EVALS: "1"
+        run: uv run melies eval --live

@@ -1,0 +1,124 @@
+{
+  "passes": [
+    {
+      "pass_type": "ugc_illimite",
+      "display_name": "UGC Illimité",
+      "monthly_or_pack_price_eur": 23.9,
+      "billing_model": "monthly_subscription",
+      "per_screening_effective_eur": 0.0,
+      "accepted_networks": [
+        "UGC",
+        "MK2",
+        "Partner Art et Essai cinemas (Le Champo, Reflet Médicis, Le Louxor, etc.)"
+      ],
+      "format_surcharges_eur": {
+        "standard": 0.0,
+        "4K Laser": 0.0,
+        "35mm": 0.0,
+        "70mm": 2.0,
+        "3D": 2.5,
+        "Dolby Atmos": 0.0,
+        "Grand Large": 2.0,
+        "IMAX": 5.0
+      },
+      "notes": "Unlimited standard screenings across UGC, MK2, and most independent Paris Art et Essai cinemas. Special events or 70mm/Grand Large may carry a small supplement."
+    },
+    {
+      "pass_type": "pathe_cinepass",
+      "display_name": "Pathé CinéPass",
+      "monthly_or_pack_price_eur": 22.9,
+      "billing_model": "monthly_subscription",
+      "per_screening_effective_eur": 0.0,
+      "accepted_networks": [
+        "Pathé cinemas (Palace, Wepler, Parnasse, Beaugrenelle, Alésia)",
+        "Fondation Jérôme Seydoux-Pathé"
+      ],
+      "format_surcharges_eur": {
+        "standard": 0.0,
+        "4K Laser": 0.0,
+        "35mm": 0.0,
+        "Dolby Atmos": 0.0,
+        "LED Onyx": 2.0,
+        "Dolby Cinema": 5.0,
+        "IMAX": 5.5,
+        "4DX": 6.5,
+        "3D": 2.0
+      },
+      "notes": "Unlimited standard screenings at Pathé venues. Under-26 CinéPass Jeunes is discounted (~17.90 EUR/mo). Premium formats (IMAX, Dolby Cinema, 4DX) add a reduced pass-holder supplement."
+    },
+    {
+      "pass_type": "carte_cip",
+      "display_name": "Carte CIP (Cinémas Indépendants Parisiens)",
+      "monthly_or_pack_price_eur": 40.0,
+      "billing_model": "prepaid_pack",
+      "per_screening_effective_eur": 8.0,
+      "accepted_networks": [
+        "30+ independent Paris Art et Essai cinemas (Le Champo, Reflet Médicis, Christine Cinéma Club, Le Louxor, Studio 28, L'Entrepôt, etc.)"
+      ],
+      "format_surcharges_eur": {
+        "standard": 0.0,
+        "4K Laser": 0.0,
+        "35mm": 0.0,
+        "70mm": 1.5
+      },
+      "notes": "Prepaid rechargeable card (5 entries for ~40 EUR or 9 entries for ~66 EUR, valid 6-9 months, shareable with guests). Ideal for occasional Art et Essai outings without a monthly contract."
+    },
+    {
+      "pass_type": "cinematheque_libre_pass",
+      "display_name": "Libre Pass – La Cinémathèque française",
+      "monthly_or_pack_price_eur": 13.9,
+      "billing_model": "monthly_subscription",
+      "per_screening_effective_eur": 0.0,
+      "accepted_networks": [
+        "La Cinémathèque française (Bercy)"
+      ],
+      "format_surcharges_eur": {
+        "standard": 0.0,
+        "35mm": 0.0,
+        "70mm": 0.0,
+        "4K Laser": 0.0
+      },
+      "notes": "Unlimited screenings, retrospectives, Musée Méliès, and temporary exhibitions at La Cinémathèque française (~9.90 EUR/mo for under-26)."
+    }
+  ],
+  "concessions": [
+    {
+      "concession_id": "student",
+      "display_name": "Tarif Étudiant",
+      "eligibility": "Valid student ID card",
+      "typical_discount_note": "Typically saves 2.00 to 4.50 EUR off full ticket price across Art et Essai and major chains."
+    },
+    {
+      "concession_id": "under_26",
+      "display_name": "Tarif Moins de 26 ans",
+      "eligibility": "Visitors aged 25 or under with photo ID",
+      "typical_discount_note": "Widely honored across Paris cinemas; often matches or beats student concessions."
+    },
+    {
+      "concession_id": "senior",
+      "display_name": "Tarif Senior (65+)",
+      "eligibility": "Visitors aged 65 and older",
+      "typical_discount_note": "Applies standard concession rate at most Parisian cinemas."
+    },
+    {
+      "concession_id": "morning",
+      "display_name": "Séance Matinale (avant 12h)",
+      "eligibility": "Any moviegoer attending screenings starting before 12:00",
+      "typical_discount_note": "One of Paris's best deals—typically 6.50 to 9.50 EUR without needing a subscription."
+    }
+  ],
+  "format_surcharges_eur": {
+    "standard": 0.0,
+    "4K Laser": 0.0,
+    "35mm": 0.0,
+    "16mm": 0.0,
+    "70mm": 2.5,
+    "Grand Large": 2.5,
+    "Dolby Atmos": 1.0,
+    "LED Onyx": 3.0,
+    "3D": 2.5,
+    "Dolby Cinema": 6.5,
+    "IMAX": 7.0,
+    "4DX": 8.0
+  }
+}
